@@ -1,0 +1,20 @@
+@page "/todo"
+@rendermode InteractiveServer
+
+<h3>Todo Pro</h3>
+<p>Get everything done!</p>
+
+
+@if(taskList.Count == 0){
+    <p>There are no current tasks. Please add one! </p>
+}
+
+@*
+todo page will contain a list of items that can CRUD 
+*@
+@code {
+
+public string task = "";
+public List<string> taskList = new List<string>();
+
+}
